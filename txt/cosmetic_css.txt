@@ -14678,3 +14678,4 @@ div[style*="width:   3"][style*="height:   "]
 .other-ads-container
 .ad-area:not(.ad-box, .text-ad)
 .ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
+.dd-dialog-wrapper .response__promoted
